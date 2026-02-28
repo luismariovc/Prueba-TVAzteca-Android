@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">prueba-tv-azteca-android</string>
+
+    <!-- Secciones del catálogo -->
+    <string name="section_destacados">Destacados</string>
+    <string name="section_nuevos">Nuevos</string>
+    <string name="section_populares">Populares</string>
+    <string name="section_todos">Todos</string>
+
+    <!-- Detalle de película -->
+    <string name="detail_title">Detalle</string>
+    <string name="back_content_description">Volver</string>
+    <string name="label_trailer">Trailer</string>
+    <string name="label_year">Año</string>
+    <string name="label_duration">Duración</string>
+    <string name="label_score">Puntuación</string>
+    <string name="duration_min">%1$s min</string>
+    <string name="director_label">Director: %1$s</string>
+    <string name="producer_label">Productor: %1$s</string>
+
+    <!-- Diálogo sin internet -->
+    <string name="dialog_no_internet_title">Sin conexión</string>
+    <string name="dialog_no_internet_message">No hay conexión a internet. Revisa tu red y vuelve a intentar.</string>
+    <string name="dialog_retry">Reintentar</string>
+
+    <!-- Estado vacío -->
+    <string name="empty_catalog_title">Sin películas</string>
+    <string name="empty_catalog_message">No hay películas para mostrar. Desliza hacia abajo para actualizar.</string>
+
+    <!-- Acciones -->
+    <string name="action_share">Compartir</string>
+    <string name="share_film_subject">Película: %1$s</string>
+    <string name="share_film_text">%1$s (%2$s)\n\n%3$s</string>
+
+    <!-- Mensajes de error -->
+    <string name="error_load_catalog">Error al cargar el catálogo</string>
+    <string name="error_load_detail">Error al cargar el detalle</string>
+    <string name="error_film_id_required">filmId es requerido para Detail</string>
+</resources>

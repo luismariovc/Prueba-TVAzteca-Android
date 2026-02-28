@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Padding -->
+    <dimen name="padding_xs">2dp</dimen>
+    <dimen name="padding_small">4dp</dimen>
+    <dimen name="padding_small_medium">6dp</dimen>
+    <dimen name="padding_medium">8dp</dimen>
+    <dimen name="padding_medium_large">10dp</dimen>
+    <dimen name="padding_large">12dp</dimen>
+    <dimen name="padding_xl">16dp</dimen>
+
+    <!-- Spacing (between elements) -->
+    <dimen name="spacing_medium">10dp</dimen>
+
+    <!-- Border -->
+    <dimen name="border_thin">1dp</dimen>
+    <dimen name="border_medium">2dp</dimen>
+
+    <!-- Elevation -->
+    <dimen name="elevation_low">2dp</dimen>
+    <dimen name="elevation_medium">4dp</dimen>
+
+    <!-- Corner radius -->
+    <dimen name="radius_small">8dp</dimen>
+    <dimen name="radius_medium">10dp</dimen>
+    <dimen name="radius_large">12dp</dimen>
+    <dimen name="radius_xl">16dp</dimen>
+
+    <!-- Card / item sizes -->
+    <dimen name="carousel_card_width">200dp</dimen>
+    <dimen name="film_card_width">130dp</dimen>
+</resources>
