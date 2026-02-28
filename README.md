@@ -12,7 +12,7 @@ Aplicación Android de catálogo de películas de **Studio Ghibli**. Muestra un 
 
 ## Autor
 
-*Luis*
+*Luis Mario Vanegas Cruz*
 
 ---
 
@@ -90,7 +90,7 @@ Los reportes se generan en `app/build/reports/tests/testDebugUnitTest/`.
    - En el catálogo o en la pantalla de error, arrastra hacia abajo para volver a cargar los datos.
 
 3. **Sin conexión**  
-   - Si no hay internet, se muestra un diálogo **“Sin conexión”** con botón **“Reintentar”**.  
+   - Si no hay internet, se muestra un diálogo **"Sin conexión"** con botón **"Reintentar"**.  
    - Funciona igual en catálogo y en detalle.
 
 4. **Pantalla de detalle**  
@@ -105,10 +105,47 @@ Los reportes se generan en `app/build/reports/tests/testDebugUnitTest/`.
    - Si el catálogo no tiene películas, se muestra un mensaje y se puede usar pull to refresh.
 
 7. **Reintentar en error**  
-   - En cualquier pantalla de error (no solo sin internet) hay botón **“Reintentar”** para volver a cargar.
+   - En cualquier pantalla de error (no solo sin internet) hay botón **"Reintentar"** para volver a cargar.
 
-8. **Compartir**  
-   - En el detalle de una película, el botón **“Compartir”** abre el selector del sistema para enviar título, año y descripción por apps (WhatsApp, correo, etc.).
+8. **Extra/Compartir**  
+   - En el detalle de una película, el botón **"Compartir"** abre el selector del sistema para enviar título, año y descripción por apps (WhatsApp, correo, etc.).
+
+---
+
+## Propuestas de mejora a futuro
+
+### 1. Login y registro con Firebase Authentication
+Integrar **Firebase Authentication** para permitir que los usuarios creen una cuenta y accedan con correo y contraseña, o mediante proveedores sociales como Google y Facebook. Esto habilitaría funcionalidades personalizadas por usuario, como sincronizar favoritos en la nube, historial de reproducción y preferencias, todo respaldado por **Firestore** o **Realtime Database**.
+
+### 2. Monitoreo de errores con Firebase Crashlytics
+Integrar **Firebase Crashlytics** para detectar, registrar y analizar fallos en tiempo real. Permite recibir reportes detallados de crashes con el stack trace completo, versión de la app y dispositivo afectado, facilitando la identificación y corrección de errores en producción de forma rápida y prioritaria.
+
+### 3. Persistencia local con Room
+Actualmente el caché es en memoria y se pierde al cerrar la app. Integrar **Room** permitiría conservar los datos entre sesiones y ofrecer una experiencia offline completa sin necesidad de conexión previa.
+
+### 4. Paginación con Paging 3
+El listado "Todos" carga todas las películas de una sola vez. Adoptar **Paging 3** mejoraría el rendimiento y la memoria, especialmente si el catálogo crece o se conecta a una API con más contenido.
+
+### 5. Búsqueda y filtros
+Añadir una barra de búsqueda por título y filtros por director, año o puntuación para que el usuario encuentre películas más rápidamente dentro del catálogo.
+
+### 6. Trailers reales mediante YouTube o servidor propio
+La API de Ghibli no provee URLs de trailers. Se podría integrar la **YouTube Data API** o mantener un backend propio que asocie cada película con su trailer oficial en YouTube o en un CDN.
+
+### 7. Favoritos
+Permitir al usuario marcar películas como favoritas y acceder a ellas en una sección dedicada, con persistencia en Room o DataStore.
+
+### 8. Notificaciones push
+Integrar **Firebase Cloud Messaging (FCM)** para enviar notificaciones cuando se agreguen nuevas películas o contenido destacado.
+
+### 9. Tests de integración y UI con Espresso / Compose Testing
+Ampliar la cobertura de pruebas añadiendo tests de integración para los repositorios y tests de UI con **Compose Testing** o **Espresso** para las pantallas principales.
+
+### 10. Accesibilidad (a11y)
+Revisar y mejorar el soporte de **TalkBack**, añadir `contentDescription` en todos los elementos interactivos e imágenes, y garantizar contraste de colores adecuado conforme a WCAG 2.1.
+
+### 11. Internacionalización (i18n)
+Extraer todos los textos a archivos de recursos `strings.xml` y añadir traducciones al inglés (y otros idiomas) para facilitar la distribución de la app a nivel internacional.
 
 ---
 
